@@ -46,8 +46,8 @@ compatibility_flags = []
 #     的真实 id，无需手动处理。
 #   - 用命令行 `wrangler deploy`：必须把 id 换成自己命名空间的真实 id
 #     （`wrangler kv namespace create KV` 会打印出来），否则会报
-#     "namespace not found"。下面这个 id 是作者账号的命名空间，仅作默认值占位。
+#    原始示例 id 属于作者账号，部署时应使用自己的命名空间 id。
 # ---------------------------------------------------------------------------
 [[kv_namespaces]]
 binding = "KV"
-id = "15f3c0419430447fa2d409526552c50a"    # warp-yaml-KV（作者账号的命名空间，一键部署时会被自动改写）
+id = "3146b6646a6848f2964688340c0aaf3b"    # warp-yaml: 当前账号的 KV 命名空间
